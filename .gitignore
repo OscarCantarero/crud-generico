@@ -1,0 +1,48 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logs and diagnostics
+*.log
+logs/
+api-startup*.log
+
+# Local databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Test outputs
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Generated test run logs
+TEST_RESULTS.md
+TEST_RESULTS_TIMELINE.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (if used for tooling)
+node_modules/

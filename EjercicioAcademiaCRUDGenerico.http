@@ -1,0 +1,6 @@
+@EjercicioAcademiaCRUDGenerico_HostAddress = http://localhost:5137
+
+GET {{EjercicioAcademiaCRUDGenerico_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
